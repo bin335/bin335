@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:87CEEB,100:FFF1A8&height=200&section=header&text=Hi%20there%2C%20I'm%20bin335&fontColor=2B4C6F&fontSize=44&animation=fadeIn" alt="bin header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:87CEEB,100:FFF1A8&height=200&section=header&text=Hi%20there%2C%20I'm%20bin335&fontColor=2B4C6F&fontSize=44&animation=fadeIn" alt="bin335 header banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&duration=3000&pause=800&color=4BA3D3&center=true&vCenter=true&width=520&lines=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C+%EB%AC%B8%EC%A0%9C%EB%A5%BC+%ED%91%B8%EB%8A%94+%EA%B0%9C%EB%B0%9C%EC%9E%90;Python+%C2%B7+Data+Analysis+%C2%B7+Simulation" alt="데이터로 문제를 푸는 개발자" />
 
